@@ -9,3 +9,4 @@ pwd: command in Linux stands for "print working directory." Its primary function
 cd: short for "change directory," is a fundamental shell command used to navigate the file system. It allows users to move between different directories (folders) within the operating system.
 mkdir: command in Linux is used to create new directories (folders) in the file system.
 rmdir: command in Linux is specifically designed for removing empty directories. 
+cp command in Linux is used to copy files and directories. It duplicates content from a source location to a specified destination, leaving the original intact.
