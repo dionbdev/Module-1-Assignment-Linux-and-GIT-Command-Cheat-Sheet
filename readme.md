@@ -12,3 +12,4 @@ rmdir: command in Linux is specifically designed for removing empty directories.
 cp command in Linux is used to copy files and directories. It duplicates content from a source location to a specified destination, leaving the original intact.
 mv: command in Linux is used for two primary functions: moving files and directories, and renaming files and directories.
 rm: command in Linux is used to remove or delete files and directories from the file system. It is a powerful command and should be used with caution, as deleted files are generally not recoverable, unlike moving them to a recycle bin. 
+touch: standard command used in the UNIX/Linux operating system which is used to create, change and modify the timestamps of a file.
