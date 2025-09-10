@@ -6,3 +6,4 @@ git log Show commit logs
 git-init - Create an empty Git repository or reinitialize an existing one
 ls: Lists files and directories in the current directory.
 pwd: command in Linux stands for "print working directory." Its primary function is to display the full path of the current directory you are currently operating within in the terminal. 
+cd: short for "change directory," is a fundamental shell command used to navigate the file system. It allows users to move between different directories (folders) within the operating system.
