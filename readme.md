@@ -5,3 +5,4 @@ git status Displays paths that have differences between the index file and the c
 git log Show commit logs
 git-init - Create an empty Git repository or reinitialize an existing one
 ls: Lists files and directories in the current directory.
+pwd: command in Linux stands for "print working directory." Its primary function is to display the full path of the current directory you are currently operating within in the terminal. 
