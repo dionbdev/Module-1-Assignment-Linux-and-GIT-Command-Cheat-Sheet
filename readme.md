@@ -10,3 +10,4 @@ cd: short for "change directory," is a fundamental shell command used to navigat
 mkdir: command in Linux is used to create new directories (folders) in the file system.
 rmdir: command in Linux is specifically designed for removing empty directories. 
 cp command in Linux is used to copy files and directories. It duplicates content from a source location to a specified destination, leaving the original intact.
+mv: command in Linux is used for two primary functions: moving files and directories, and renaming files and directories.
